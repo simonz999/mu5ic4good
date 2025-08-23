@@ -144,3 +144,35 @@ layer(base);
     @apply inline-flex;
   }
 }
+
+/* Example for mobile-specific adjustments */
+@media (max-width: 768px) {
+  .slick-prev {
+    left: -10px !important; /* Smaller margin on mobile */
+    z-index: 1000;
+  }
+
+  .slick-next {
+    right: -10px !important; /* Smaller margin on mobile */
+    z-index: 1000;
+  }
+}
+.slick-prev:before,
+.slick-next:before {
+  color: #d75564 !important;
+  top: 30% !important;
+}
+
+.slick-dots {
+  bottom: -45px !important; /* Reset default bottom positioning */
+  /* Adjust as needed to position above the slider */
+  /* Add other positioning properties like left, right, or use flexbox for alignment */
+}
+
+.slick-dots li button:before {
+  color: #d75564 !important; /* e.g., #CCCCCC for light gray */
+}
+
+.slick-dots li.slick-active button:before {
+  color: #ff0000 !important; /* e.g., #0000FF for blue */
+}
