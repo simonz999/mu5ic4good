@@ -50,7 +50,7 @@ const Brands = () => {
                     <path d="M3 10h18"></path>
                   </svg>
                   <span className="text-dark-gray dark:text-gray-300">
-                    Saturday August 02, 2025 | 2:00 PM CDT{" "}
+                    Saturday August 01, 2026 | 2:00 PM CDT{" "}
                   </span>
                 </div>
                 <div className="flex items-center text-lg">
